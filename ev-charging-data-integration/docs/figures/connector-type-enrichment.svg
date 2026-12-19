@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="647" viewBox="0 0 760 647" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Connector-type enrichment</title>
+  <desc id="description">For each in-scope DC catalogue record, assess the associated source evidence. Record the connector description and source if a usable description exists, or retain a missing connector field otherwise. Both branches feed the summary of coverage and remaining gaps.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 Z" fill="#47677A"/>
+    </marker>
+  </defs>
+  <rect width="760" height="647" rx="19" fill="#F5F8FB"/>
+  <text x="32" y="46" font-size="28" font-weight="700" fill="#163247">Connector-type enrichment</text>
+  <path d="M 380 140 V 163" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 380 231 V 255" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 380 367 V 389 H 204 V 435" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 380 389 H 556 V 435" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 204 511 V 541 H 556 V 511" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 380 541 V 566" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="180" y="76" width="400" height="64" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="380.0" y="114.0">In-scope DC catalogue record</tspan></text>
+<rect x="180" y="167" width="400" height="64" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="380.0" y="205.0">Assess associated source evidence</tspan></text>
+<path d="M 380 258 L 585 313 L 380 368 L 175 313 Z" fill="#E6F3F0" stroke="#70AFA8" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="19" font-weight="600" fill="#154E4A"><tspan x="380" y="308">Usable connector</tspan><tspan x="380" y="330">description?</tspan></text>
+<rect x="181" y="399" width="46" height="24" rx="10" fill="#F5F8FB"/>
+<rect x="534" y="399" width="44" height="24" rx="10" fill="#F5F8FB"/>
+<text text-anchor="middle" font-size="15" font-weight="700" fill="#154E4A"><tspan x="204" y="417">Yes</tspan></text>
+<text text-anchor="middle" font-size="15" font-weight="700" fill="#163247"><tspan x="556" y="417">No</tspan></text>
+<rect x="36" y="439" width="336" height="72" rx="11" fill="#E6F3F0" stroke="#70AFA8" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#154E4A"><tspan x="204.0" y="470.0">Record connector description</tspan><tspan x="204.0" y="492.0">and source</tspan></text>
+<rect x="388" y="439" width="336" height="72" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="556.0" y="481.0">Retain missing connector field</tspan></text>
+<rect x="180" y="570" width="400" height="56" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="380.0" y="604.0">Summarise coverage and review gaps</tspan></text>
+</svg>

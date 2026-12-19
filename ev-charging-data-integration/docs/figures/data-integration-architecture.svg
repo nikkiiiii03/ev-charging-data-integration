@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="552" viewBox="0 0 760 552" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Data integration architecture</title>
+  <desc id="description">The government charging catalogue yields DC-labelled records. Fields from saved external snapshots are standardised in parallel. The resulting charging records are associated, enriched with connector descriptions and their provenance, and assessed for catalogue-record coverage.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 Z" fill="#47677A"/>
+    </marker>
+  </defs>
+  <rect width="760" height="552" rx="19" fill="#F5F8FB"/>
+  <text x="32" y="46" font-size="28" font-weight="700" fill="#163247">Data integration architecture</text>
+  <path d="M 202 140 V 164" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 558 140 V 164" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 202 232 V 256 H 558 V 232" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 380 256 V 288" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 380 354 V 375" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 380 442 V 463" fill="none" stroke="#47677A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="32" y="76" width="340" height="64" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="202.0" y="114.0">Government charging catalogue</tspan></text>
+<rect x="388" y="76" width="340" height="64" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="558.0" y="114.0">Saved external source snapshots</tspan></text>
+<rect x="32" y="168" width="340" height="64" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="202.0" y="206.0">DC-labelled catalogue records</tspan></text>
+<rect x="388" y="168" width="340" height="64" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="558.0" y="206.0">Standardised source fields</tspan></text>
+<rect x="180" y="292" width="400" height="62" rx="11" fill="#E6F3F0" stroke="#70AFA8" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#154E4A"><tspan x="380.0" y="329.0">Associate charging records</tspan></text>
+<rect x="180" y="380" width="400" height="62" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="380.0" y="406.0">Attach connector descriptions</tspan><tspan x="380.0" y="428.0">and provenance</tspan></text>
+<rect x="180" y="468" width="400" height="62" rx="11" fill="#FFFFFF" stroke="#A4BBCD" stroke-width="1.5"/><text text-anchor="middle" font-size="19" font-weight="600" fill="#163247"><tspan x="380.0" y="505.0">Assess catalogue-record coverage</tspan></text>
+</svg>
