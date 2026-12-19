@@ -1,0 +1,46 @@
+*.py
+*.pyw
+*.r
+*.R
+*.sql
+*.sh
+
+# Source datasets, caches and database snapshots
+raw/
+cache/
+data/raw/
+data/interim/
+data/private/
+data/cache/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+*.shp
+*.shx
+*.dbf
+*.gpkg
+
+# Allow approved aggregate data for showcase figures
+!assets/figures/*-summary.csv
+!assets/figures/*-summary.json
+
+# Archives and source-report formats
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.pdf
+*.doc
+*.docx
